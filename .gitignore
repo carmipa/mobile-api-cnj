@@ -120,3 +120,11 @@ CLAUDE.local.md
 *.ai-session.json
 MEMORY.md
 **/MEMORY.md
+
+# --- SAIDAS DE BUILD ANDROID: nunca versionadas (sao regeneraveis) ---
+# Um APK de 78 MB estava versionado e ja foi publicado; binario grande incha
+# todo clone para sempre e nao pode ser inspecionado pelas conferencias.
+*.apk
+*.aab
+*.apks
+*.aar
