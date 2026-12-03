@@ -67,7 +67,25 @@ android/assets
 android/local.properties
 android/key.properties
 
-# Artefatos locais de assistentes de IA: ficam so na maquina, nunca no repositorio.
+# =============================================================================
+# ARTEFATOS LOCAIS DE ASSISTENTES DE IA — NUNCA ENTRAM NESTE REPOSITORIO
+#
+# ESTE REPOSITORIO E PUBLICO.
+#
+# Pastas e arquivos de configuracao, sessao, instrucao, memoria e historico de
+# assistentes de IA ficam SO na maquina do desenvolvedor. Eles costumam conter
+# caminhos locais, notas internas, documentacao privada, trechos de outros
+# projetos e, as vezes, credenciais — nada disso pode ser publicado.
+#
+# REGRA: se um arquivo existe apenas porque um assistente de IA o criou ou o le,
+# ele NAO e versionado aqui. Nao remover nem afrouxar estas linhas.
+#
+# Lembrete tecnico: .gitignore nao desrastreia o que ja esta no indice. Se algum
+# destes caminhos aparecer em `git ls-files`, e violacao — corrigir com
+# `git rm --cached <caminho>` (o arquivo continua no disco) e commitar so isso.
+# =============================================================================
+
+# --- Pastas de configuracao e sessao de assistentes ---
 .claude/
 .codex/
 .gemini/
@@ -75,3 +93,30 @@ android/key.properties
 .windsurf/
 .continue/
 .aider*
+.roo/
+.cline/
+.kilocode/
+.augment/
+.sourcegraph/
+.ai/
+.ai-notes/
+
+# --- Arquivos de instrucao de assistente, na raiz e em qualquer subpasta ---
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+CLAUDE.local.md
+**/CLAUDE.md
+**/AGENTS.md
+**/GEMINI.md
+**/CLAUDE.local.md
+.cursorrules
+.windsurfrules
+.clinerules
+.aiderignore
+.github/copilot-instructions.md
+
+# --- Anotacoes, memoria e contexto de sessao gerados por assistente ---
+*.ai-session.json
+MEMORY.md
+**/MEMORY.md
